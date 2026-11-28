@@ -1,0 +1,46 @@
+# ---- never commit: secrets / credentials
+secrets/
+*.env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- never commit: company knowledge (local only, private) and its index
+knowledge_base/
+**/.rag/
+
+# ---- never commit: model weights (local / junctions to AI-Avatar) and caches
+models/
+uavatar/tools/bridge/embed_models/
+uavatar/tools/bridge/voices/
+uavatar/tools/bridge/ocr_models/
+uavatar/tools/bridge/speaker_models/
+uavatar/tools/bridge/stt_models/
+*.onnx
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# ---- upstream OpenTalking clone (pinned commit recorded in docs_neural/IMPLEMENTATION_CHECKLIST.md)
+opentalking/
+
+# ---- runtime output / logs
+logs/
+**/bridge_log.txt
+**/bridge_err.txt
+**/worker_logs/
+*.log
+
+# ---- environments, dependencies, builds
+**/.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+
+# ---- local QA copies of docs_web references (originals are in uavatar/docs_web)
+uavatar/web/frontend/qa/refs/

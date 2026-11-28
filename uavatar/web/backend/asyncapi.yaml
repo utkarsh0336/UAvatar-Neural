@@ -1,0 +1,42 @@
+asyncapi: 3.0.0
+info:
+  title: UAvatar live session events
+  version: 1.0.0
+  description: >
+    Per-session WebSocket. Auth = session cookie + allowed Origin + owner check (no tokens in the URL).
+    Binary frames browser->server = 16 kHz mono PCM16 microphone audio (max ~10 s backlog). A new connection replaces
+    the previous one (no double capture or playback). Every JSON event carries type, schema_version (1), session_id,
+    event_id (monotonic per session), timestamp, optional turn_id and payload.
+servers:
+  local:
+    host: 127.0.0.1:5173
+    protocol: ws
+channels:
+  events:
+    address: /api/v1/sessions/{session_id}/events
+    parameters:
+      session_id: {}
+    messages:
+      sessionReady: {payload: {type: object, properties: {mode: {type: string, enum: [voice, video]}, capabilities: {type: object}, resumed: {type: boolean}}}}
+      transcriptPartial: {payload: {type: object, properties: {text: {type: string}, revision: {type: integer}}}}
+      transcriptFinal: {payload: {type: object, properties: {text: {type: string}, language: {type: string}}}}
+      assistantThinking: {payload: {type: object}}
+      assistantResponse: {payload: {type: object, properties: {text: {type: string}, language: {type: string}}}}
+      assistantSpeaking:
+        description: Voice mode only - a chunk of Nancy's speech (video mode audio arrives in the WebRTC stream).
+        payload: {type: object, properties: {seq: {type: integer}, sr: {type: integer}, pcm: {type: string, description: base64 PCM16 mono}, text: {type: string}}}
+      assistantFinished: {payload: {type: object}}
+      sessionInterrupted: {payload: {type: object}}
+      sessionError: {payload: {type: object, properties: {code: {type: string}, retryable: {type: boolean}, message: {type: string}}}}
+      sessionHeartbeat: {payload: {type: object, properties: {last_event_id: {type: integer}}}}
+      clientInterrupt: {description: "browser->server: {type: session.interrupt}", payload: {type: object}}
+      clientMic: {description: "browser->server: {type: mic.set, payload: {enabled: bool}}", payload: {type: object, properties: {enabled: {type: boolean}}}}
+  signalling:
+    address: /api/v1/sessions/{session_id}/signalling/{ticket}
+    description: Video only. Proxied Pixel Streaming signalling to this session's own Unreal instance; ticket from GET /sessions/{id}/stream (single use, 60 s).
+    parameters:
+      session_id: {}
+      ticket: {}
+operations:
+  receiveEvents: {action: receive, channel: {$ref: '#/channels/events'}}
+  sendControl: {action: send, channel: {$ref: '#/channels/events'}}

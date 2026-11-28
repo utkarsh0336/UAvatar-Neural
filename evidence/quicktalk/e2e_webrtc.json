@@ -1,0 +1,157 @@
+{
+ "model": "quicktalk",
+ "events": [
+  {
+   "t": 13.206,
+   "event": "speech.started",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "Hi Nancy, please introduce yourself in two sentences.",
+    "utterance_id": "cmd_4138a456854348ce9739"
+   }
+  },
+  {
+   "t": 13.871,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "Hello I am Nancy.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 13.871,
+   "event": "speech.media_started",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "utterance_id": "cmd_4138a456854348ce9739"
+   }
+  },
+  {
+   "t": 15.58,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "I’m Nancy, your friendly virtual companion here to chat and help with everyday questions.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 19.359,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "Feel free to ask me anything, and I’ll do my best to assist you.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 23.087,
+   "event": "speech.ended",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "utterance_id": "cmd_4138a456854348ce9739",
+    "text": "Hello I am Nancy. I’m Nancy, your friendly virtual companion here to chat and help with everyday questions. Feel free to ask me anything, and I’ll do my best to assist you."
+   }
+  },
+  {
+   "t": 25.223,
+   "event": "speech.started",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "Please explain in detail, step by step, how to keep a healthy sleep routine.",
+    "utterance_id": "cmd_4726ce70e30a412b8026"
+   }
+  },
+  {
+   "t": 27.303,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "text": "A healthy sleep routine is built on consistent timing, a calming environment, and habits that support your body’s natural circadian rhythm.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 27.304,
+   "event": "speech.media_started",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "utterance_id": "cmd_4726ce70e30a412b8026"
+   }
+  },
+  {
+   "t": 29.469,
+   "event": "speech.ended",
+   "data": {
+    "session_id": "sess_2d867302285a",
+    "utterance_id": "cmd_4726ce70e30a412b8026"
+   }
+  }
+ ],
+ "checks": {
+  "api_health": true,
+  "webrtc_video": true,
+  "webrtc_audio_audible": true,
+  "subtitle_events": true,
+  "interrupt_ok": true,
+  "connection_kept_after_interrupt": true
+ },
+ "avatar": "nurse-nancy",
+ "avatars_available": [
+  "anchor",
+  "ancient-beauty",
+  "ancient-young-man",
+  "anime-handsome-guy",
+  "companion",
+  "custom-视频创作-生成双人眨眼视频-1-20260703-155817-381",
+  "custom-视频创作-生成双人眨眼视频-20260703-155851-393",
+  "dogo-light2d",
+  "female-host-transparent",
+  "fitness-coach",
+  "immortal-man",
+  "laozi",
+  "live-broadcast",
+  "new-year",
+  "newscaster",
+  "nurse-nancy",
+  "office-woman",
+  "singer",
+  "virtual-idol",
+  "woman"
+ ],
+ "session_id": "sess_2d867302285a",
+ "turn1": {
+  "speak_at": 13.193,
+  "first_audio_after_s": 0.842,
+  "audio_seconds": 10.46,
+  "video_frames": 405
+ },
+ "turn2_first_audio_after_s": 2.236,
+ "interrupt": {
+  "status": 200,
+  "api_ms": 2,
+  "audio_stopped_after_ms": 19,
+  "audible_frames_after_interrupt": 2
+ },
+ "video_continues_after_interrupt": true,
+ "delete_status": 200,
+ "stats": {
+  "audio_frames": 633,
+  "video_frames": 636,
+  "first_audio": 14.035,
+  "first_video": 10.272,
+  "audio_sr": 48000,
+  "video_size": [
+   474,
+   596
+  ],
+  "audio_seconds": 12.659999999999819
+ },
+ "event_types": [
+  "speech.ended",
+  "speech.media_started",
+  "speech.started",
+  "subtitle.chunk"
+ ]
+}

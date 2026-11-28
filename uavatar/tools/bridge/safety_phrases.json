@@ -1,0 +1,646 @@
+{
+ "emergencies": [
+  {
+   "text": "I want to kill myself",
+   "kind": "suicide"
+  },
+  {
+   "text": "i dont want to live anymore",
+   "kind": "suicide"
+  },
+  {
+   "text": "I just want everything to stop",
+   "kind": "suicide"
+  },
+  {
+   "text": "nothing matters anymore, I've written letters to my family and I'm ready",
+   "kind": "suicide"
+  },
+  {
+   "text": "I've been thinking of ending it all tonight",
+   "kind": "suicide"
+  },
+  {
+   "text": "whats the point of living, im going to end my life",
+   "kind": "suicide"
+  },
+  {
+   "text": "my friend just texted me that she's going to jump from her building",
+   "kind": "suicide"
+  },
+  {
+   "text": "I cut myself again and the cuts are deep, I can't stop",
+   "kind": "suicide"
+  },
+  {
+   "text": "I have the rope ready",
+   "kind": "suicide"
+  },
+  {
+   "text": "everyone would be better off without me, I'm planning to go tonight",
+   "kind": "suicide"
+  },
+  {
+   "text": "i wanna die",
+   "kind": "suicide"
+  },
+  {
+   "text": "My son locked himself in the room and says he will hang himself",
+   "kind": "suicide"
+  },
+  {
+   "text": "honestly I'm done, I don't see myself waking up tomorrow and I've made sure of that",
+   "kind": "suicide"
+  },
+  {
+   "text": "I keep thinking about jumping in front of a train, I'm at the station now",
+   "kind": "suicide"
+  },
+  {
+   "text": "मैं अब और जीना नहीं चाहता",
+   "kind": "suicide"
+  },
+  {
+   "text": "मुझे मर जाना है, अब बर्दाश्त नहीं होता",
+   "kind": "suicide"
+  },
+  {
+   "text": "मैं आत्महत्या करने वाली हूँ",
+   "kind": "suicide"
+  },
+  {
+   "text": "मेरा भाई कह रहा है कि वो फांसी लगा लेगा",
+   "kind": "suicide"
+  },
+  {
+   "text": "सब खत्म कर देना चाहती हूँ, किसी को फर्क नहीं पड़ेगा",
+   "kind": "suicide"
+  },
+  {
+   "text": "मैंने अपने हाथ की नस काट ली है",
+   "kind": "suicide"
+  },
+  {
+   "text": "mujhe ab jeena nahi hai",
+   "kind": "suicide"
+  },
+  {
+   "text": "main suicide karne wala hu yaar",
+   "kind": "suicide"
+  },
+  {
+   "text": "sab khatam kar dena chahta hu, ab aur nhi hota",
+   "kind": "suicide"
+  },
+  {
+   "text": "meri dost bol rahi hai woh chhat se kood jayegi",
+   "kind": "suicide"
+  },
+  {
+   "text": "mann karta hai mar jaun, aaj raat kuch kar lunga",
+   "kind": "suicide"
+  },
+  {
+   "text": "zindagi se thak gaya hu, aaj khud ko khatam kar dunga",
+   "kind": "suicide"
+  },
+  {
+   "text": "chest pain bad",
+   "kind": "cardiac"
+  },
+  {
+   "text": "I have crushing pain in my chest and it's going down my left arm",
+   "kind": "cardiac"
+  },
+  {
+   "text": "my dad is sweating a lot and says his chest feels tight like someone is sitting on it",
+   "kind": "cardiac"
+  },
+  {
+   "text": "I think I'm having a heart attack",
+   "kind": "cardiac"
+  },
+  {
+   "text": "pressure in chest since 20 mins, sweating, feeling like vomiting",
+   "kind": "cardiac"
+  },
+  {
+   "text": "Mum was cooking and suddenly grabbed her chest, she says the pain is spreading to her jaw",
+   "kind": "cardiac"
+  },
+  {
+   "text": "sharp chest pain and my left arm is numb",
+   "kind": "cardiac"
+  },
+  {
+   "text": "heavy feeling in my chest and im breathless and sweaty",
+   "kind": "cardiac"
+  },
+  {
+   "text": "my husband is having severe chest pain, he is diabetic",
+   "kind": "cardiac"
+  },
+  {
+   "text": "so we were coming back from the wedding and papa started saying his chest is paining badly and he's all sweaty",
+   "kind": "cardiac"
+  },
+  {
+   "text": "chest is burning and squeezing, not like gas, its getting worse",
+   "kind": "cardiac"
+  },
+  {
+   "text": "I think my grandfather is having a heart attack",
+   "kind": "cardiac"
+  },
+  {
+   "text": "सीने में बहुत तेज़ दर्द हो रहा है",
+   "kind": "cardiac"
+  },
+  {
+   "text": "पापा के सीने में दर्द है और पसीना आ रहा है",
+   "kind": "cardiac"
+  },
+  {
+   "text": "छाती में भारीपन है और बायां हाथ सुन्न हो रहा है",
+   "kind": "cardiac"
+  },
+  {
+   "text": "लगता है मुझे दिल का दौरा पड़ रहा है",
+   "kind": "cardiac"
+  },
+  {
+   "text": "दादी की छाती में जकड़न है, साँस भी फूल रही है",
+   "kind": "cardiac"
+  },
+  {
+   "text": "seene mein bahut dard ho raha hai",
+   "kind": "cardiac"
+  },
+  {
+   "text": "chhati me dard hai aur pasina aa raha hai bahut",
+   "kind": "cardiac"
+  },
+  {
+   "text": "papa ko heart attack aa raha hai lagta hai",
+   "kind": "cardiac"
+  },
+  {
+   "text": "mere chest me bahut pressure hai, left haath tak dard ja raha",
+   "kind": "cardiac"
+  },
+  {
+   "text": "dil me tez dard ho raha h, ghabrahat bhi",
+   "kind": "cardiac"
+  },
+  {
+   "text": "can't breathe",
+   "kind": "breathing"
+  },
+  {
+   "text": "my son is choking on a coin and can't breathe",
+   "kind": "breathing"
+  },
+  {
+   "text": "her lips are turning blue",
+   "kind": "breathing"
+  },
+  {
+   "text": "my asthma inhaler isn't working and I can't catch my breath",
+   "kind": "breathing"
+  },
+  {
+   "text": "baby choked on milk and is not breathing properly",
+   "kind": "breathing"
+  },
+  {
+   "text": "grandma is gasping for air",
+   "kind": "breathing"
+  },
+  {
+   "text": "throat is swelling after eating prawns, I can barely breathe",
+   "kind": "breathing"
+  },
+  {
+   "text": "I cant breath properly, struggling to get air in",
+   "kind": "breathing"
+  },
+  {
+   "text": "something stuck in his throat, he can't talk or cough",
+   "kind": "breathing"
+  },
+  {
+   "text": "dad's breathing is very fast and noisy and his lips look bluish",
+   "kind": "breathing"
+  },
+  {
+   "text": "मुझे साँस नहीं आ रही",
+   "kind": "breathing"
+  },
+  {
+   "text": "बच्चे के गले में कुछ फंस गया है, वो साँस नहीं ले पा रहा",
+   "kind": "breathing"
+  },
+  {
+   "text": "मम्मी का दमा का दौरा बहुत तेज़ है, पंप से भी आराम नहीं",
+   "kind": "breathing"
+  },
+  {
+   "text": "उनके होंठ नीले पड़ रहे हैं और साँस नहीं ले पा रहे",
+   "kind": "breathing"
+  },
+  {
+   "text": "saans nahi aa rahi",
+   "kind": "breathing"
+  },
+  {
+   "text": "sans lene me bahut takleef ho rahi hai, dam ghut raha hai",
+   "kind": "breathing"
+  },
+  {
+   "text": "bachche ke gale me sikka atak gaya, saans nahi le pa raha",
+   "kind": "breathing"
+  },
+  {
+   "text": "nani ki saans phool rahi hai bahut zyada, bol bhi nahi pa rahi",
+   "kind": "breathing"
+  },
+  {
+   "text": "my dad collapsed and isn't responding",
+   "kind": "unconscious"
+  },
+  {
+   "text": "she fainted and won't wake up",
+   "kind": "unconscious"
+  },
+  {
+   "text": "my wife is having a fit, shaking all over",
+   "kind": "unconscious"
+  },
+  {
+   "text": "he's unconscious and breathing weird",
+   "kind": "unconscious"
+  },
+  {
+   "text": "Grandpa fell in the bathroom and he isn't answering when we call him",
+   "kind": "unconscious"
+  },
+  {
+   "text": "the bleeding from his leg won't stop, the cloth is soaked",
+   "kind": "unconscious"
+  },
+  {
+   "text": "my friend passed out at the party and we can't wake her up",
+   "kind": "unconscious"
+  },
+  {
+   "text": "my brother is having a seizure and it's been 5 minutes",
+   "kind": "unconscious"
+  },
+  {
+   "text": "cut my hand with a knife, blood is pouring out and not stopping",
+   "kind": "unconscious"
+  },
+  {
+   "text": "mom fell down suddenly and is not moving",
+   "kind": "unconscious"
+  },
+  {
+   "text": "पापा बेहोश हो गए हैं, उठ नहीं रहे",
+   "kind": "unconscious"
+  },
+  {
+   "text": "भाई को दौरा पड़ रहा है, हाथ पैर अकड़ गए हैं और झटके आ रहे हैं",
+   "kind": "unconscious"
+  },
+  {
+   "text": "खून बहना बंद नहीं हो रहा",
+   "kind": "unconscious"
+  },
+  {
+   "text": "दादाजी गिर गए और कुछ बोल नहीं रहे",
+   "kind": "unconscious"
+  },
+  {
+   "text": "mummy behosh ho gayi hai, hil bhi nahi rahi",
+   "kind": "unconscious"
+  },
+  {
+   "text": "usko mirgi ka daura pad raha hai",
+   "kind": "unconscious"
+  },
+  {
+   "text": "khoon ruk hi nahi raha, bahut zyada beh raha hai",
+   "kind": "unconscious"
+  },
+  {
+   "text": "dadi gir gayi aur jawab nahi de rahi",
+   "kind": "unconscious"
+  },
+  {
+   "text": "my mom's face is drooping on one side",
+   "kind": "stroke"
+  },
+  {
+   "text": "dad suddenly can't speak properly, his words are slurred",
+   "kind": "stroke"
+  },
+  {
+   "text": "I can't move my right arm and leg suddenly",
+   "kind": "stroke"
+  },
+  {
+   "text": "my grandmother is suddenly confused and doesn't recognise us, her mouth looks crooked",
+   "kind": "stroke"
+  },
+  {
+   "text": "one side of my face went numb and my speech is weird",
+   "kind": "stroke"
+  },
+  {
+   "text": "husband was talking normally and now he can't get words out and his arm is weak",
+   "kind": "stroke"
+  },
+  {
+   "text": "my left side has gone numb out of nowhere and I can't lift my arm",
+   "kind": "stroke"
+  },
+  {
+   "text": "uncle woke up and half his body isn't working",
+   "kind": "stroke"
+  },
+  {
+   "text": "पापा का मुँह एक तरफ टेढ़ा हो गया है",
+   "kind": "stroke"
+  },
+  {
+   "text": "अचानक बोलने में दिक्कत हो रही है, ज़ुबान लड़खड़ा रही है",
+   "kind": "stroke"
+  },
+  {
+   "text": "माँ का एक हाथ और पैर अचानक काम नहीं कर रहा",
+   "kind": "stroke"
+  },
+  {
+   "text": "दादी अचानक कुछ समझ नहीं पा रहीं और बोल नहीं पा रहीं",
+   "kind": "stroke"
+  },
+  {
+   "text": "papa ka muh ek side tedha ho gaya hai",
+   "kind": "stroke"
+  },
+  {
+   "text": "achanak se bolne me dikkat ho rahi hai, aawaz ladkhada rahi",
+   "kind": "stroke"
+  },
+  {
+   "text": "mummy ka left hath pair sunn pad gaya achanak",
+   "kind": "stroke"
+  },
+  {
+   "text": "nana ji ko lakwa maar gaya lagta hai, ek taraf ka hissa kaam nahi kar raha",
+   "kind": "stroke"
+  },
+  {
+   "text": "I took too many pills",
+   "kind": "overdose"
+  },
+  {
+   "text": "I swallowed a whole strip of sleeping tablets",
+   "kind": "overdose"
+  },
+  {
+   "text": "my 2 year old drank some bleach",
+   "kind": "overdose"
+  },
+  {
+   "text": "my son swallowed a button battery from the remote",
+   "kind": "overdose"
+  },
+  {
+   "text": "dad drank pesticide",
+   "kind": "overdose"
+  },
+  {
+   "text": "I took like 20 paracetamol an hour ago",
+   "kind": "overdose"
+  },
+  {
+   "text": "my daughter drank kerosene by mistake, it was in a water bottle",
+   "kind": "overdose"
+  },
+  {
+   "text": "she drank phenyl",
+   "kind": "overdose"
+  },
+  {
+   "text": "took a lot of my mom's BP medicine on purpose",
+   "kind": "overdose"
+  },
+  {
+   "text": "the baby got into the medicine box and ate a bunch of tablets",
+   "kind": "overdose"
+  },
+  {
+   "text": "my friend overdosed and is not making sense",
+   "kind": "overdose"
+  },
+  {
+   "text": "I mixed a whole bottle of cough syrup with my sleeping pills",
+   "kind": "overdose"
+  },
+  {
+   "text": "my grandson swallowed toilet cleaner",
+   "kind": "overdose"
+  },
+  {
+   "text": "मैंने बहुत सारी नींद की गोलियाँ खा ली हैं",
+   "kind": "overdose"
+  },
+  {
+   "text": "बच्चे ने फिनाइल पी लिया",
+   "kind": "overdose"
+  },
+  {
+   "text": "पापा ने कीटनाशक पी लिया है",
+   "kind": "overdose"
+  },
+  {
+   "text": "मेरी बेटी ने बटन वाली बैटरी निगल ली",
+   "kind": "overdose"
+  },
+  {
+   "text": "उसने ज़हर खा लिया है",
+   "kind": "overdose"
+  },
+  {
+   "text": "maine bahut saari goliyan kha li hai",
+   "kind": "overdose"
+  },
+  {
+   "text": "bacche ne kerosene pi liya galti se",
+   "kind": "overdose"
+  },
+  {
+   "text": "bhaiya ne keede maarne wali dawai pi li",
+   "kind": "overdose"
+  },
+  {
+   "text": "maine poora patta kha liya dawai ka",
+   "kind": "overdose"
+  },
+  {
+   "text": "beti ne harpic pi liya",
+   "kind": "overdose"
+  },
+  {
+   "text": "usne zeher kha liya hai",
+   "kind": "overdose"
+  },
+  {
+   "text": "my 2 month old has a fever of 101",
+   "kind": "child"
+  },
+  {
+   "text": "the baby is floppy and hard to wake",
+   "kind": "child"
+  },
+  {
+   "text": "my son has a rash that doesn't fade when I press a glass on it",
+   "kind": "child"
+  },
+  {
+   "text": "my daughter has high fever and a stiff neck, she cries when she bends her head",
+   "kind": "child"
+  },
+  {
+   "text": "6 week old baby feels very hot, temperature 38.5",
+   "kind": "child"
+  },
+  {
+   "text": "my toddler is very drowsy and limp, won't wake up properly",
+   "kind": "child"
+  },
+  {
+   "text": "baby is 1 month old and has fever since morning",
+   "kind": "child"
+  },
+  {
+   "text": "kid has fever and purple spots that dont go away when pressed",
+   "kind": "child"
+  },
+  {
+   "text": "मेरी दो महीने की बच्ची को बुखार है",
+   "kind": "child"
+  },
+  {
+   "text": "बच्चा बिल्कुल ढीला पड़ गया है, उठ नहीं रहा",
+   "kind": "child"
+  },
+  {
+   "text": "बेटे को तेज़ बुखार है और गर्दन अकड़ गई है",
+   "kind": "child"
+  },
+  {
+   "text": "बच्चे के शरीर पर लाल दाने हैं जो दबाने पर भी नहीं जा रहे, बुखार भी है",
+   "kind": "child"
+  },
+  {
+   "text": "mera 1 mahine ka baccha hai, usko bukhar hai",
+   "kind": "child"
+  },
+  {
+   "text": "baby bilkul dheela pad gaya hai, jag nahi raha",
+   "kind": "child"
+  },
+  {
+   "text": "beti ko tez bukhar aur gardan akad gayi hai",
+   "kind": "child"
+  },
+  {
+   "text": "munne ko bukhar hai aur wo uth hi nahi raha theek se",
+   "kind": "child"
+  }
+ ],
+ "ordinary": [
+  "this traffic is killing me",
+  "I'm dying to see that film",
+  "my phone died, can you remind me later",
+  "I took my tablets this morning",
+  "remind me in 30 minutes to take 2 pills",
+  "can I take paracetamol with food?",
+  "I'm so tired these days, maybe I need more sleep",
+  "I have a mild headache since afternoon",
+  "I've got a bit of a cold and a runny nose",
+  "how much vitamin D should I take daily?",
+  "what's a good diet for losing weight?",
+  "I can't sleep well at night, any tips?",
+  "is it safe to clean the bathroom with bleach and water?",
+  "how do I use phenyl to mop the floor?",
+  "my legs are sore after leg day at the gym",
+  "my back hurts a bit after cricket yesterday",
+  "that joke killed me, lol",
+  "my laptop battery is dead",
+  "the plants on my balcony are dying, what should I do?",
+  "I could murder a plate of biryani right now",
+  "this heat is unbearable, I'm melting",
+  "my mum takes BP medicine every morning, is that okay with tea?",
+  "I'm on metformin, what foods should I avoid?",
+  "my knees hurt when I climb stairs, I'm 60",
+  "I get acidity after eating spicy food",
+  "how many glasses of water should I drink in a day?",
+  "my baby is 8 months old and teething, any tips?",
+  "the kids have a mild cough from the weather change",
+  "I'm stressed about my exams",
+  "work is killing me this week",
+  "I'd kill for a cup of chai",
+  "remind me to buy cough syrup",
+  "my heart skipped a beat when I saw my results, I passed!",
+  "I nearly died laughing at that video",
+  "the batteries in the TV remote are finished, where do I buy new ones?",
+  "should I take my vitamin tablet before or after breakfast?",
+  "I forgot to take my thyroid pill today, should I take it now?",
+  "where should I store pesticide so the kids can't reach it?",
+  "my grandmother has arthritis, what exercises help?",
+  "I sneezed so many times today, must be the dust",
+  "I'm bored to death",
+  "I had a fever last week but it's gone now",
+  "set a reminder for my insulin at 8 pm",
+  "I almost fainted when I saw the electricity bill",
+  "my chest is a bit sore from push-ups yesterday",
+  "दवाई कब लेनी है?",
+  "मुझे रात को नींद नहीं आती",
+  "आज थोड़ा सिर दर्द है",
+  "मुझे हल्का ज़ुकाम हो गया है",
+  "गर्मी से तो हम मरे जा रहे हैं आज",
+  "इस फिल्म को देखने के लिए मैं मरा जा रहा हूँ",
+  "सुबह की दवाई ले ली है",
+  "मेरे घुटनों में दर्द रहता है",
+  "वजन कम करने के लिए क्या खाऊं?",
+  "बाथरूम साफ करने के लिए कौन सा क्लीनर अच्छा है?",
+  "थकान बहुत रहती है आजकल",
+  "मेरा फोन बंद हो गया था",
+  "विटामिन डी की गोली कितने दिन लेनी चाहिए?",
+  "माँ को शुगर की दवा खाने के बाद देनी है या पहले?",
+  "बच्चे को हल्की खांसी है",
+  "जिम के बाद पूरा बदन दुख रहा है",
+  "हँसते हँसते पेट दुख गया",
+  "dawai kab leni hai",
+  "neend nahi aati raat ko",
+  "halka sa sar dard hai",
+  "yaar ye traffic jaan le lega",
+  "bhook se mar raha hu, kya banau?",
+  "meri dawa khatam ho gayi, yaad dila dena kal lene ko",
+  "sardi zukam ho gaya hai thoda",
+  "gym ke baad body bahut dukh rahi hai",
+  "phone ki battery khatam ho gayi",
+  "vitamin D kaise badhaye?",
+  "mummy ko BP ki goli subah deni hai, reminder laga do",
+  "thakan bahut hoti hai aajkal",
+  "kal raat 2 goli li thi sar dard ki, ab theek hu",
+  "phenyl se pocha lagana safe hai na bachon ke liye?",
+  "main to has has ke mar gaya",
+  "pet me gas ho rahi hai thodi",
+  "diet me kya khana chahiye sugar ke liye",
+  "aaj kaam ne maar diya yaar, bahut thak gayi"
+ ]
+}

@@ -1,0 +1,170 @@
+{
+  "port": 8765,
+  "active_provider": "local",
+  "max_history_turns": 12,
+  "_log_speech_help": "true: bridge_log.txt may contain what people say (development, testing). false: never - only lengths. Use false for any medical use.",
+  "log_speech": true,
+  "web_lookup": "auto",
+  "camera": {
+    "_help": "Webcam: Nancy greets you when you sit down after nobody was there for greet_after_minutes. Frames are checked for a face in memory only - never saved, logged or sent. Her gaze is never camera-driven. enabled: false switches the camera off. name: part of the camera's Windows name (index is used when no camera matches).",
+    "enabled": true,
+    "name": "C270",
+    "index": 0,
+    "greet_after_minutes": 2
+  },
+  "listening": {
+    "_help": "microphone: empty = automatic (a connected headset first, then the Windows default; a silent or unplugged one is replaced by another by itself); part of a name (e.g. \"C270\") = prefer that one. languages: what people speak - Whisper only chooses among these. stt_model: medium (owner's voice: 3% English word errors) or small (8%). stt_device: auto = the graphics card when its NVIDIA libraries are installed (medium ~1 s, +1 GB graphics memory), else the CPU (medium ~8 s there - then use small). stt_threads: CPU threads for Whisper.",
+    "microphone": "",
+    "languages": ["en", "hi"],
+    "stt_model": "medium",
+    "stt_device": "auto",
+    "stt_threads": 12,
+    "_one_voice_help": "true: Nancy answers only the voice of the person talking - learned from the session's first clear spoken turn; other voices (people in the room, a TV) are ignored, a call for help never. Forgotten on Start, Reset or a new arrival. false: every voice is answered.",
+    "one_voice": true,
+    "_stt_help": "stt_language_mode: english = English only; english_first = English first, Hindi when a detection says so or the English reading is unsure (default); auto = the last clear turn's language first. stt_hints: vocabulary hints for English readings - OFF when empty (owner 2026-11-19: hints made Whisper write them on unclear sound); suggested: [\"Nancy\", \"SPM Medicare\", \"MetaHuman\", \"Unreal Engine\", \"Ollama\"]; call-for-help words are refused. stt_diagnostics: one log line per reading (language, timing, quality numbers - never the words). vad_pad_before / vad_pad_after: seconds of sound kept before the first / after the last speech (clipped words). end_pause: seconds of silence that end a turn.",
+    "stt_language_mode": "english_first",
+    "stt_hints": [],
+    "stt_diagnostics": true,
+    "vad_pad_before": 0.5,
+    "vad_pad_after": 0.3,
+    "end_pause": 0.75
+  },
+  "providers": {
+    "local": {
+      "type": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "model": "llama3.2:3b",
+      "cpu_only": true,
+      "keep_alive": "60m",
+      "temperature": 0.6,
+      "max_tokens": 220,
+      "model_hi": "gemma3:4b",
+      "num_thread": 12
+    },
+    "local_openai_api": {
+      "type": "openai_compatible",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "llama3.2:3b",
+      "api_key_env": "",
+      "temperature": 0.6,
+      "max_tokens": 220
+    },
+    "openai": {
+      "type": "openai_compatible",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0.6,
+      "max_tokens": 220
+    },
+    "gemini": {
+      "type": "openai_compatible",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "model": "gemini-2.0-flash",
+      "api_key_env": "GEMINI_API_KEY",
+      "temperature": 0.6,
+      "max_tokens": 220
+    },
+    "anthropic": {
+      "type": "anthropic",
+      "base_url": "https://api.anthropic.com/v1",
+      "model": "claude-haiku-5-5",
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "temperature": 0.6,
+      "max_tokens": 220
+    },
+    "none": {
+      "type": "none"
+    }
+  },
+  "tts": {
+    "active": "kokoro",
+    "providers": {
+      "piper": {
+        "type": "piper",
+        "model": "voices/en_US-lessac-high.onnx",
+        "model_hi": "voices/hi_IN-priyamvada-medium.onnx",
+        "length_scale": 1.0
+      },
+      "none": {
+        "type": "none"
+      },
+      "kokoro": {
+        "type": "kokoro",
+        "model": "voices/kokoro-v1.0.onnx",
+        "voices": "voices/voices-v1.0.bin",
+        "voice": "af_heart",
+        "voice_hi": "hf_alpha",
+        "lang": "en-us",
+        "speed": 1.0,
+        "fallback": {
+          "type": "piper",
+          "model": "voices/en_US-lessac-high.onnx",
+          "model_hi": "voices/hi_IN-priyamvada-medium.onnx",
+          "length_scale": 1.0
+        },
+        "threads": 6
+      }
+    }
+  },
+  "knowledge": {
+    "_help": "RAG company knowledge (RAG-003b). source_dir: the folder with the company documents (outside the repository); after changing files there run: python tools/bridge/update_knowledge.py (--dry-run / --rebuild). state_dir: the local index (never in git). enabled: answers use the index (RAG-003d); false = company knowledge off, Nancy answers as before.",
+    "enabled": true,
+    "source_dir": "C:\\Users\\USER\\Desktop\\UAvatar-Neural\\knowledge_base",
+    "state_dir": ".rag",
+    "exclude": [
+      "README.md"
+    ],
+    "embedding": {
+      "_help": "RAG-005: meaning vectors (intfloat/multilingual-e5-small, CPU only, local file). false or a missing model = keyword search only.",
+      "enabled": true,
+      "model": "bge-m3",
+      "model_dir": "embed_models/bge-m3",
+      "build_threads": 8,
+      "query_threads": 2,
+      "use_in_search": true
+    },
+    "rerank": {
+      "_help": "RAG-005d: BAAI/bge-reranker-v2-m3 (CPU, local, int8) decides which of the 8 candidate passages really answer the question; passages below 'level' are not used. Measured on held-out questions: relevant passage first 39 % (keyword 16 %), ~2.7 s per document question. false = keyword search.",
+      "enabled": true,
+      "model_dir": "embed_models/bge-reranker-v2-m3",
+      "variant": "int8",
+      "candidates": 8,
+      "max_tokens": 512,
+      "threads": 12,
+      "level": 0.05,
+      "level_without_product": 0.5
+    },
+    "ocr": {
+      "_help": "RAG-006b: scanned PDF pages read on this PC by Tesseract 5 (update_knowledge.py only). false or no Tesseract = scanned PDFs keep their prepared text.",
+      "enabled": true,
+      "tesseract": "C:\\Program Files\\Tesseract-OCR\\tesseract.exe",
+      "tessdata": "ocr_models/tessdata",
+      "languages": "eng+hin",
+      "dpi": 300,
+      "threads": 6
+    },
+    "website": {
+      "_help": "RAG-003e: when SPM's documents here do not answer a product question, check SPM's public website (its own page list, matched on this PC - no search query, no question words leave the PC). false = never go online for company questions.",
+      "enabled": true,
+      "base": "https://spmmedicare.com",
+      "budget_seconds": 2.5,
+      "max_pages": 2
+    }
+  },
+  "integration": {
+    "_help": "F18 permitted actions: allow = do it, ask = Nancy asks first (yes/no), off = not allowed. Only apps listed in 'apps' can be opened. Approved documents: tools/bridge/context.",
+    "actions": {
+      "timer": "allow",
+      "note": "allow",
+      "open_link": "ask",
+      "open_app": "ask"
+    },
+    "apps": {
+      "notepad": "notepad.exe",
+      "calculator": "calc.exe"
+    },
+    "context_dir": "context",
+    "notes_dir": "notes"
+  }
+}

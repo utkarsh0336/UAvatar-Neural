@@ -1,0 +1,165 @@
+{
+ "model": "mock",
+ "events": [
+  {
+   "t": 13.506,
+   "event": "speech.started",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "Hi Nancy, please introduce yourself in two sentences.",
+    "utterance_id": "cmd_1f8a73c7bd0e4d1688a5"
+   }
+  },
+  {
+   "t": 13.61,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "Hello I am Nancy.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 13.615,
+   "event": "speech.media_started",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "utterance_id": "cmd_1f8a73c7bd0e4d1688a5"
+   }
+  },
+  {
+   "t": 16.191,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "I’m Nancy, your friendly virtual companion who’s here to chat and help with everyday questions.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 17.706,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "I love sharing calm, helpful conversation whenever you need it.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 17.709,
+   "event": "speech.ended",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "utterance_id": "cmd_1f8a73c7bd0e4d1688a5",
+    "text": "Hello I am Nancy. I’m Nancy, your friendly virtual companion who’s here to chat and help with everyday questions. I love sharing calm, helpful conversation whenever you need it."
+   }
+  },
+  {
+   "t": 25.585,
+   "event": "speech.started",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "Please explain in detail, step by step, how to keep a healthy sleep routine.",
+    "utterance_id": "cmd_2a48e44317b84a0bb5bc"
+   }
+  },
+  {
+   "t": 27.828,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "Step 1: Set a regular sleep‑wake schedule.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 27.852,
+   "event": "speech.media_started",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "utterance_id": "cmd_2a48e44317b84a0bb5bc"
+   }
+  },
+  {
+   "t": 29.218,
+   "event": "subtitle.chunk",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "text": "Choose a bedtime and a wake‑time that you can keep every day, even on weekends, to anchor your circadian rhythm.",
+    "is_final": false
+   }
+  },
+  {
+   "t": 30.136,
+   "event": "speech.ended",
+   "data": {
+    "session_id": "sess_2ec6c18fe0c8",
+    "utterance_id": "cmd_2a48e44317b84a0bb5bc"
+   }
+  }
+ ],
+ "checks": {
+  "api_health": true,
+  "webrtc_video": true,
+  "webrtc_audio_audible": true,
+  "subtitle_events": true,
+  "interrupt_ok": true,
+  "connection_kept_after_interrupt": true
+ },
+ "avatar": "anchor",
+ "avatars_available": [
+  "anchor",
+  "ancient-beauty",
+  "ancient-young-man",
+  "anime-handsome-guy",
+  "companion",
+  "custom-视频创作-生成双人眨眼视频-1-20260703-155817-381",
+  "custom-视频创作-生成双人眨眼视频-20260703-155851-393",
+  "dogo-light2d",
+  "female-host-transparent",
+  "fitness-coach",
+  "immortal-man",
+  "laozi",
+  "live-broadcast",
+  "new-year",
+  "newscaster",
+  "office-woman",
+  "singer",
+  "virtual-idol",
+  "woman"
+ ],
+ "session_id": "sess_2ec6c18fe0c8",
+ "turn1": {
+  "speak_at": 13.47,
+  "first_audio_after_s": 0.372,
+  "audio_seconds": 10.94,
+  "video_frames": 396
+ },
+ "turn2_first_audio_after_s": 2.4,
+ "interrupt": {
+  "status": 200,
+  "api_ms": 14,
+  "audio_stopped_after_ms": 151,
+  "audible_frames_after_interrupt": 3
+ },
+ "video_continues_after_interrupt": true,
+ "delete_status": 200,
+ "stats": {
+  "audio_frames": 658,
+  "video_frames": 612,
+  "first_audio": 13.842,
+  "first_video": 10.64,
+  "audio_sr": 48000,
+  "video_size": [
+   2048,
+   2048
+  ],
+  "audio_seconds": 13.159999999999808
+ },
+ "event_types": [
+  "speech.ended",
+  "speech.media_started",
+  "speech.started",
+  "subtitle.chunk"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "intro": {
+  "first_text_s": 0.42,
+  "total_s": 1.15,
+  "reply": "Hello I am Nancy. I’m Nancy, your friendly virtual assistant—here to chat and help with anything you need."
+ },
+ "rag": {
+  "first_text_s": 2.06,
+  "total_s": 2.29,
+  "reply": "SPM Medicare Pvt. Ltd. is an Indian manufacturer of disposable medical devices and surgical products. Established in 2014, it produces items such as vascular‑access devices, syringes, gastro‑enterology supplies and hygiene products in clean‑room facilities with in‑house ETO sterilization. The company serves healthcare providers in India and abroad, exporting to more than 60 countries, and operates under an ISO 13485‑certified quality system with CE certification and selected US FDA 510(k) clearances."
+ },
+ "hinglish": {
+  "first_text_s": 1.04,
+  "total_s": 1.15,
+  "reply": "I’m doing well, thank you. For difficulty falling asleep, try keeping a consistent bedtime, limiting screen time before bed, avoiding caffeine in the evening, and doing a relaxing activity like gentle stretching or deep breathing. How long have you been experiencing this sleeplessness?"
+ },
+ "tts_s": 3.69,
+ "stt_roundtrip": "Hello, I am Nancy. Peter bought a big blue bottle of milk."
+}

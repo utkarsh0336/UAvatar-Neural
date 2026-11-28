@@ -1,0 +1,9 @@
+import { defineConfig } from 'vitest/config'
+import react from '@vitejs/plugin-react'
+
+// The backend (FastAPI) runs on 127.0.0.1:8000; the dev server proxies /api so cookies stay same-origin.
+export default defineConfig({
+  plugins: [react()],
+  server: { host: '127.0.0.1', port: 5173, proxy: { '/api': { target: 'http://127.0.0.1:8000', ws: true } } },
+  test: { environment: 'jsdom', setupFiles: ['src/test/setup.ts'], globals: true },
+})
